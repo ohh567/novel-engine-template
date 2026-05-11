@@ -1,0 +1,22 @@
+{
+  "characters": {
+    "protagonist": {
+      "name": "主角名",
+      "role": "主角",
+      "personality": "写下主角的核心性格、缺陷和行动方式。",
+      "current_status": {
+        "health": "正常",
+        "location": "故事起点",
+        "mood": "待定",
+        "equipment": []
+      },
+      "active_goals": [
+        "完成当前章节目标"
+      ],
+      "relationships": {},
+      "hidden_secrets": [],
+      "last_appeared": "ch000",
+      "arc_stage": "起点"
+    }
+  }
+}

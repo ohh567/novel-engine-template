@@ -1,0 +1,32 @@
+{
+  "setting": {
+    "start_date": "自定义",
+    "perspective": "第三人称有限视角/按需修改"
+  },
+  "barrier": {
+    "properties": {
+      "transparency": "如无核心异常设定可删除本段",
+      "top_match": {
+        "name": "主角名",
+        "match_rate": 1.0
+      }
+    }
+  },
+  "time_rules": {
+    "earth_to_alien_ratio": "1:1（示例，可删除）"
+  },
+  "worlds": [
+    {
+      "name": "主世界",
+      "type": "自定义",
+      "status": "active",
+      "features": [
+        "在这里写核心世界特征"
+      ]
+    }
+  ],
+  "dome_base": {
+    "location": "如无基地设定可删除",
+    "personnel": "自定义"
+  }
+}
